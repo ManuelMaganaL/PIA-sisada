@@ -18,3 +18,28 @@ CUDA 13.0
 Python 3.12.12  
 
 *Librerias utilizadas:* [requirements.txt](./requirements.txt)
+
+## Estructura requerida
+
+Dentro de las variables de entorno del archivo `.env` solo es requerido tu token de HuggingFace `HF_TOKEN`.
+
+Las carpetas `data/` y `models/` pueden contener archivos demasiado pesados, es por eso que son ignorados en git.
+
+```
+data/
+    clean/
+    raw/
+models/
+    modelo_español/
+    modelo_topic/
+    modelo_finetuned/
+notebooks/
+    1. language_training.ipynb
+    2. topic_training.ipynb
+    3. request_finetuning.ipynb
+.env
+.env.example
+.gitignore
+requirements.txt
+README.md
+```
